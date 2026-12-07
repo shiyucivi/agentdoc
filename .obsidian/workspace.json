@@ -8,35 +8,20 @@
         "type": "tabs",
         "children": [
           {
-            "id": "e04d6cb9c46554d9",
+            "id": "dd718f2c616e635e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "4 工具编排.md",
+                "file": "3 工具调用.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "4 工具编排"
-            }
-          },
-          {
-            "id": "0a0aa7ee25d6b6cd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "原生工具调用/文件编辑.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "文件编辑"
+              "title": "3 工具调用"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -114,8 +99,8 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "原生工具调用/文件编辑.md",
-                "collapseAll": true,
+                "file": "2 基础输入输出.md",
+                "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
@@ -189,7 +174,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -202,16 +188,19 @@
       "bases:新建数据库": false
     }
   },
-  "active": "0a0aa7ee25d6b6cd",
+  "active": "dd718f2c616e635e",
   "lastOpenFiles": [
-    "原生工具调用/命令行工具调用.md",
-    "原生工具调用/文件编辑.md",
+    "5 Agent loop + ReAct.md",
+    "4 工具编排.md",
+    "3 工具调用.md",
+    "2 基础输入输出.md",
+    "5 流式输出与取消.md",
     "原生工具调用/联网搜索与网页查看.md",
     "原生工具调用/浏览器调用.md",
-    "3 工具调用.md",
-    "4 工具编排.md",
-    "5 流式输出与取消.md",
-    "2 基础输入输出.md",
+    "原生工具调用/文件编辑.md",
+    "原生工具调用/命令行工具调用.md",
+    "原生工具调用",
+    "4 流式输出与取消.md",
     "1 概览.md"
   ]
 }
