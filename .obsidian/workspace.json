@@ -4,35 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "4b2fc5f26f4addf0",
+        "id": "a3afc5278dfaa066",
         "type": "tabs",
         "children": [
           {
-            "id": "e04d6cb9c46554d9",
+            "id": "1527c89b01acb831",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "3 工具调用.md",
+                "file": "5 流式输出与取消.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3 工具调用"
-            }
-          },
-          {
-            "id": "c613034d4ce163c7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "3 工具调用.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "3 工具调用"
+              "title": "5 流式输出与取消"
             }
           }
         ]
@@ -113,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "3 工具调用.md",
+                "file": "5 流式输出与取消.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -201,17 +187,17 @@
       "bases:新建数据库": false
     }
   },
-  "active": "e04d6cb9c46554d9",
+  "active": "1527c89b01acb831",
   "lastOpenFiles": [
     "4 工具编排与简单ReAct循环.md",
-    "5 Agent loop + ReAct.md",
+    "5 流式输出与取消.md",
     "3 工具调用.md",
+    "5 Agent loop + ReAct.md",
     "2 基础输入输出.md",
     "原生工具调用/文件编辑.md",
     "原生工具调用/命令行工具调用.md",
     "原生工具调用/联网搜索与网页查看.md",
     "原生工具调用/浏览器调用.md",
-    "5 流式输出与取消.md",
     "1 概览.md"
   ]
 }
